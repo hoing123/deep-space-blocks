@@ -2,7 +2,7 @@
 
 一款以太空为主题的落块消行游戏。可以和五波首领交手、挑战竞速，也可以安静地挖穿一座太空矿井。
 
-**[下载 Windows x64 游戏](https://github.com/hoing123/deep-space-blocks/releases/download/v1.0.1/DeepSpaceBlocks-Windows-x64.exe)**
+**[下载 Windows x64 游戏](https://github.com/hoing123/deep-space-blocks/releases/download/v1.0.2/DeepSpaceBlocks-Windows-x64.exe)**
 
 下载后双击 `DeepSpaceBlocks-Windows-x64.exe` 运行。美术、音乐和音效已打包在程序中，无需安装 Godot。按 **F11** 或 **Alt+Enter** 切换全屏。设置与成绩自动保存在本机。
 
@@ -30,6 +30,12 @@
 
 每局默认抽取一套皮肤和一首配乐。在设置里选择固定选项或关闭音乐。主菜单切换到另一种模式时，会随机响起一记实录乐器音；音效和音乐音量分别可调。
 
+## v1.0.2 更新
+
+启动时自动预热粒子与折射着色器，并将旋转、碎裂与爆炸粒子改为常驻对象池复用，消除首次触发特效时的帧冻结与资源反复建删。
+
+限制前台帧率上限为 120 FPS、失焦后台自动降至 15 FPS 并合并冗余重绘；滑块拖动与马拉松破纪录改为防抖/结算落盘，降低常驻 CPU 占用并避免磁盘瞬卡。同时新增独立快板 EQ 总线并放宽主总线压缩起音，进一步强化硬降竹木快板的清脆冲击感。
+
 ## v1.0.1 更新
 
 硬降落地现在使用六种竹木快板声。每轮六种各响一次，跨轮也避开连续重复。从三格以上硬降时，先有一声轻短的下落风声。
@@ -38,12 +44,12 @@
 
 ## 版本与许可信息
 
-Windows x64 · v1.0.1
+Windows x64 · v1.0.2
 
 下载文件的 SHA-256：
 
 ```text
-26a8b52ff0b9fd28cc43434a1424724eb5558580805af1b6a9c206a50fe636f9
+baec5d56adc501fbf1d754056dc1b1413de3aeab4f1e870ffeda9ac322474f16
 ```
 
 本仓库提供游戏的可执行版本和说明。Godot 引擎使用 MIT 许可证。部分实录乐器取自 Versilian Studios 的 VSCO 2 Community Edition，采用 CC0 授权。快板板点由 gmni 的 [bamboo.wav](https://freesound.org/people/gmni/sounds/67046/) 与 TheBuilder15 的 [Sticks Clapping](https://freesound.org/people/TheBuilder15/sounds/367051/) 剪取、叠合而成，两份录音均采用 CC0 1.0。以下通知随本版本提供。
